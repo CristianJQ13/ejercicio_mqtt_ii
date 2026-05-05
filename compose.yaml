@@ -1,0 +1,11 @@
+services:
+  clientemqtt:
+    build: .
+    image: ejercicio_mqtt_ii
+    container_name: ejercicio_mqtt_ii
+    env_file:
+      - .env
+    environment:
+      - TZ=America/Argentina/Buenos_Aires 
+    restart: unless-stopped
+    init: true
